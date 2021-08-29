@@ -1,4 +1,4 @@
-Welcome to the SPMall wiki!
+# Welcome to the SPMall wiki!
 
 - SSH 접속 // 비공개
   - 22번 포트, 접속 추가
